@@ -45,4 +45,5 @@ Replace `<your-environment-name>` with the actual environment name defined in yo
 └── README.md         # Project description and instructions
 ```
 
+Our work has now been accepted at QCE-2025 - For slides please refer https://docs.google.com/presentation/d/12b1J6_JT6mWCL3XVxlI_wbEOW2-afeFQTA7d794N8_0/edit?usp=sharing
 
